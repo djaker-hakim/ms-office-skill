@@ -1,5 +1,5 @@
 ﻿---
-name: office-files
+name: ms-office-skill
 description: Generate .docx, .xlsx, and .pptx files from a compact JSON/Markdown spec. Use when the user asks to create or export a Word document, Excel spreadsheet/workbook, or PowerPoint deck/slide deck. Prefer this over writing generator code or OOXML.
 ---
 
@@ -144,4 +144,5 @@ Notes: `type` is auto-detected when omitted (`stats`, `quote`, `image`, `columns
 2. Write a compact spec (prefer `.md` for prose docs; `.json` for sheets/decks/structured docs). Keep it small.
 3. Run the command. Report the output path.
 4. If rendering looks off, tweak the spec (shorten text, set widths/column types, adjust image width) and rerun. For docx TOC, tell the user to open in Word and update fields.
+
 
